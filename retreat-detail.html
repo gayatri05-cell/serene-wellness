@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Retreat – Serene</title>
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.png">
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- main css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css?v=7">
+    <!-- tabler icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/3.57.0/tabler-icons-200.css" integrity="sha512-RZvSs2SdDIYpNG3aIEApUfokeMiYcS92aK56BuRFNfrjHA715GpTAyxweYk1p2uCnPiA1SuZcOJStezPocx56g==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true"><span class="preloader-word"><span>serene</span></span></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header>
+      <nav class="navbar navbar-expand-lg py-3 sticky-top">
+        <div class="container">
+          <a class="navbar-brand d-lg-none d-block" href="index.html">
+            <img src="assets/img/logo.png" width="100">
+          </a>
+          <a class="d-lg-none d-block" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample"><i class="ti ti-category text-dark fs-2"></i></a>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav m-auto mb-2 mb-lg-0 align-items-center">
+              <li class="nav-item me-5">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item me-5">
+                <a class="nav-link" href="retreat.html">Retreat</a>
+              </li>
+              <li class="nav-item me-5 d-lg-block d-none">
+                <a class="navbar-brand" href="index.html">
+                  <img src="assets/img/logo.png" width="150">
+                </a>
+              </li>
+              <li class="nav-item me-5">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item me-5">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="offcanvas mobile-offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasExampleLabel">Serene</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+          <ul class="m-nav d-lg-none">
+            <li><a class="m-nav-link active" href="index.html">Home</a></li>
+            <li><a class="m-nav-link" href="retreat.html">Retreat</a></li>
+            <li><a class="m-nav-link" href="about.html">About</a></li>
+            <li><a class="m-nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <noscript>
+        <p class="container py-5">Please enable JavaScript to view retreat details, or <a href="retreat.html">browse all retreats</a>.</p>
+      </noscript>
+
+      <section class="container-fluid bg-main detail-hero py-5">
+        <span class="deco deco-1" data-parallax="-120" aria-hidden="true"></span>
+        <span class="deco deco-2" data-parallax="140" aria-hidden="true"></span>
+        <div class="container py-4">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <nav class="detail-crumbs" aria-label="Breadcrumb"><a href="retreat.html">Retreats</a><i class="ti ti-chevron-right"></i><span id="dCrumb"></span></nav>
+              <span class="retreat-eyebrow"><i class="ti ti-map-pin me-1"></i><span id="dLoc"></span></span>
+              <h1 class="about-title mt-3" id="dTitle"></h1>
+              <p class="about-text mt-4" id="dTag"></p>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a href="#book" class="btn btn-main">Reserve Your Spot</a>
+                <a href="#itinerary" class="btn btn-main btn-outline-subtle">See the Days</a>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="detail-hero-frame">
+                <span class="location-badge" id="dBadge"></span>
+                <div class="img-mask rounded-4 w-100"><img id="dImg" src="" alt="" class="w-100 detail-hero-img"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container facts-wrap">
+        <div class="facts">
+          <div class="fact"><i class="ti ti-calendar-event"></i><span>Dates</span><strong id="fDates"></strong></div>
+          <div class="fact"><i class="ti ti-moon-stars"></i><span>Duration</span><strong id="fDur"></strong></div>
+          <div class="fact"><i class="ti ti-users"></i><span>Group size</span><strong>Up to 14 women</strong></div>
+          <div class="fact"><i class="ti ti-tag"></i><span>Starting at</span><strong id="fPrice"></strong></div>
+        </div>
+      </section>
+
+      <section class="container py-5 my-5">
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <h2 class="about-us-box-title">About this retreat</h2>
+            <p class="mt-3 detail-intro" id="dIntro"></p>
+            <ul class="detail-checks mt-4" id="dHighlights"></ul>
+
+            <h2 class="about-us-box-title mt-5 pt-4" id="itinerary">Your days at a glance</h2>
+            <ol class="timeline mt-4" id="dDays"><span class="timeline-line"><span class="timeline-fill"></span></span></ol>
+
+            <h2 class="about-us-box-title mt-5 pt-4">What’s included</h2>
+            <div class="row g-4 mt-1">
+              <div class="col-md-6">
+                <ul class="detail-checks one">
+                  <li><i class="ti ti-check"></i>Boutique sanctuary stay, private or twin-sharing</li>
+                  <li><i class="ti ti-check"></i>Nourishing daily meals and herbal teas</li>
+                  <li><i class="ti ti-check"></i>All practices, ceremonies and circles</li>
+                  <li><i class="ti ti-check"></i>Airport and local transfers</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="detail-checks one no">
+                  <li><i class="ti ti-minus"></i>Flights to and from the destination</li>
+                  <li><i class="ti ti-minus"></i>Travel insurance</li>
+                  <li><i class="ti ti-minus"></i>Personal shopping and extras</li>
+                  <li><i class="ti ti-minus"></i>Optional spa treatments</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="booking-card" id="book">
+              <span class="price-label d-block">All-inclusive starting at</span>
+              <span class="detail-price" id="bPrice"></span> <small>/ person</small>
+              <div class="mt-3">
+                <div class="booking-row"><span>Dates</span><strong id="bDates"></strong></div>
+                <div class="booking-row"><span>Duration</span><strong id="bDur"></strong></div>
+                <div class="booking-row"><span>Availability</span><strong id="bSpots"></strong></div>
+              </div>
+              <a href="contact.html#reserve-section" class="btn btn-main w-100 mt-4 py-2">Reserve Your Spot</a>
+              <p class="small mt-3 mb-0"><i class="ti ti-shield-heart me-1"></i>A 30% refundable deposit holds your seat.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-fluid bg-second py-5 detail-others">
+        <div class="container py-5">
+          <h2 class="about-us-box-title text-center mb-5">You may also love</h2>
+          <div class="row g-4 justify-content-center dest-row" id="dOthers"></div>
+        </div>
+      </section>
+
+      <section class="container-fluid main-bg-color py-5 text-center">
+        <div class="container py-5">
+          <h2 class="text-white about-cta-title">Your seat is waiting</h2>
+          <p class="text-white mt-3 mb-4">Come on your own or bring a friend. We will take care of the rest.</p>
+          <a href="contact.html#reserve-section" class="btn btn-main btn-cream">Reserve Your Spot</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer-bg pt-5 position-relative">
+      <img src="assets/img/shape.png" alt="" aria-hidden="true" width="100%" class="footer-shape">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6">
+            <img src="assets/img/logo.png" alt="Serene Wellness Retreat Logo" width="150">
+            <p class="mt-3">Serene brings women together through meaningful wellness experiences that nurture connection, healing, and joy. A space to slow down, find balance, and reconnect with yourself.</p>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h4 class="mb-4 footer-title">Links</h4>
+            <ul class="footer-links p-0">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="retreat.html">Retreat</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h4 class="mb-4 footer-title">Retreat</h4>
+            <ul class="footer-links p-0">
+              <li><a href="retreat.html">Bali Soul Escape</a></li>
+              <li><a href="retreat.html">Nature & Renewal</a></li>
+              <li><a href="retreat.html">Ocean Wellness Escape</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4 class="mb-4 footer-title">Get In Touch</h4>
+            <ul class="footer-links p-0">
+              <li><a href="contact.html"><i class="ti ti-map-pin contact-icon"></i> Pune, Maharashtra, India</a></li>
+              <li><a href="mailto:hello@serenewellness.com"><i class="ti ti-mail contact-icon"></i> hello@serenewellness.com</a></li>
+              <li><a href="tel:+919876543210"><i class="ti ti-phone-call contact-icon"></i> +91 98765 43210</a></li>
+            </ul>
+            <ul class="d-flex align-items-center gap-3 p-0">
+              <li><a href="#" aria-label="LinkedIn" class="social-media-link"><i class="ti ti-brand-linkedin"></i></a></li>
+              <li><a href="#" aria-label="Instagram" class="social-media-link"><i class="ti ti-brand-instagram"></i></a></li>
+              <li><a href="#" aria-label="YouTube" class="social-media-link"><i class="ti ti-brand-youtube"></i></a></li>
+              <li><a href="#" aria-label="Facebook" class="social-media-link"><i class="ti ti-brand-facebook"></i></a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-12">
+            <img src="assets/img/15.jpg" alt="Serene retreat nature view" class="rounded-4 w-100 h-100">
+          </div>
+        </div>
+      </div>
+      <div class="main-bg-color py-4 mt-4">
+        <p class="text-center mb-0 text-white">2026 @ All Rights Reserved Serene</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+    <!-- main js  -->
+    <script src="assets/js/main.js"></script>
+    <script>
+      if (window.gsap) gsap.config({
+        nullTargetWarn: false
+      });
+    </script>
+    <script src="assets/js/retreat-detail.js?v=7"></script>
+    <script src="assets/js/animations.js?v=7"></script>
+    <script src="assets/js/floating.js?v=7"></script>
+    <script src="assets/js/modern.js?v=7"></script>
+  </body>
+</html>
